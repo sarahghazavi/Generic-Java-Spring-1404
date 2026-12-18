@@ -1,0 +1,8 @@
+# Maven output
+/target/
+
+# IDE and local files
+/.idea/
+*.iml
+.vscode/
+.DS_Store
